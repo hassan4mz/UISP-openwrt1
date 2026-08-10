@@ -28,9 +28,9 @@ class FakeOpenwrtApi implements OpenwrtApi {
 }
 
 class FakeDiscoveryServiceEmpty implements DiscoveryService {
-  final OpenwrtApi _api = FakeOpenwrtApi();
+  final OpenwrtApi _api;
 
-  FakeDiscoveryServiceEmpty() : super(api: _api);
+  FakeDiscoveryServiceEmpty() : _api = FakeOpenwrtApi();
 
   @override
   Future<List<DeviceInfo>> discover() async => [];

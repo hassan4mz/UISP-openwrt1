@@ -1,7 +1,19 @@
-include: package:flutter_lints/flutter.yaml
+# Analysis options for OpenSetup app
+# Self-contained, no external linter packages required
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
 
 linter:
   rules:
-    avoid_print: false
-    prefer_const_constructors: true
-    prefer_const_literals_to_create_immutables: true
+    - avoid_print
+    - prefer_const_constructors
+    - prefer_const_literals_to_create_immutables
+    - avoid_unnecessary_containers
+    - prefer_single_quotes
+    - sort_pub_dependencies
+    - unnecessary_const
+    - unnecessary_new
+    - use_key_in_widget_constructors

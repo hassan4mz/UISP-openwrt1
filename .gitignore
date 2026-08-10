@@ -1,6 +1,6 @@
 ```
 # Dependencies
-.pub/
+.pub-cache/
 .dart_tool/
 build/
 
@@ -9,26 +9,33 @@ build/
 .env.local
 *.env.*
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# IDE files
+# Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Coverage
 coverage/
 htmlcov/
 .coverage
 
-# Distribution
-dist/
-bin/
+# Distribution / packaging
+*.tar
+*.tar.*
+*.jar
+*.war
+*.zip
+*.gz
+*.rar
+*.7z
 ```
