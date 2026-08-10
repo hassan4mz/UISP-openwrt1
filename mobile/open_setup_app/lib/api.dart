@@ -19,7 +19,8 @@ class HttpOpenwrtApi implements OpenwrtApi {
   Future<DeviceInfo?> getInfo(Uri base) async {
     try {
       final client = HttpClient();
-      final request = await client.getUrl(base.resolve('/api/v1/info')).timeout(_timeout);
+      final request =
+          await client.getUrl(base.resolve('/api/v1/info')).timeout(_timeout);
       final response = await request.close().timeout(_timeout);
 
       if (response.statusCode != 200) {
@@ -41,7 +42,8 @@ class HttpOpenwrtApi implements OpenwrtApi {
   Future<SetupResult> configureWifi(Uri base, WifiConfig config) async {
     try {
       final client = HttpClient();
-      final request = await client.postUrl(base.resolve('/api/v1/wifi')).timeout(_timeout);
+      final request =
+          await client.postUrl(base.resolve('/api/v1/wifi')).timeout(_timeout);
       request.headers.set(HttpHeaders.contentTypeHeader, 'application/json');
       request.write(jsonEncode(config.toJson()));
 
@@ -64,7 +66,8 @@ class HttpOpenwrtApi implements OpenwrtApi {
   Future<SetupResult> configureAdmin(Uri base, AdminConfig config) async {
     try {
       final client = HttpClient();
-      final request = await client.postUrl(base.resolve('/api/v1/admin')).timeout(_timeout);
+      final request =
+          await client.postUrl(base.resolve('/api/v1/admin')).timeout(_timeout);
       request.headers.set(HttpHeaders.contentTypeHeader, 'application/json');
       request.write(jsonEncode(config.toJson()));
 
@@ -87,7 +90,8 @@ class HttpOpenwrtApi implements OpenwrtApi {
   Future<SetupResult> apply(Uri base) async {
     try {
       final client = HttpClient();
-      final request = await client.postUrl(base.resolve('/api/v1/apply')).timeout(_timeout);
+      final request =
+          await client.postUrl(base.resolve('/api/v1/apply')).timeout(_timeout);
       request.headers.set(HttpHeaders.contentTypeHeader, 'application/json');
       request.write('{}');
 

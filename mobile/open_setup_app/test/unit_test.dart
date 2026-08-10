@@ -17,18 +17,23 @@ class FakeOpenwrtApi implements OpenwrtApi {
     SetupResult? fakeAdminResult,
     SetupResult? fakeApplyResult,
   })  : _fakeInfo = fakeInfo,
-        _fakeWifiResult = fakeWifiResult ?? const SetupResult(success: true, message: 'OK'),
-        _fakeAdminResult = fakeAdminResult ?? const SetupResult(success: true, message: 'OK'),
-        _fakeApplyResult = fakeApplyResult ?? const SetupResult(success: true, message: 'OK');
+        _fakeWifiResult =
+            fakeWifiResult ?? const SetupResult(success: true, message: 'OK'),
+        _fakeAdminResult =
+            fakeAdminResult ?? const SetupResult(success: true, message: 'OK'),
+        _fakeApplyResult =
+            fakeApplyResult ?? const SetupResult(success: true, message: 'OK');
 
   @override
   Future<DeviceInfo?> getInfo(Uri base) async => _fakeInfo;
 
   @override
-  Future<SetupResult> configureWifi(Uri base, WifiConfig config) async => _fakeWifiResult;
+  Future<SetupResult> configureWifi(Uri base, WifiConfig config) async =>
+      _fakeWifiResult;
 
   @override
-  Future<SetupResult> configureAdmin(Uri base, AdminConfig config) async => _fakeAdminResult;
+  Future<SetupResult> configureAdmin(Uri base, AdminConfig config) async =>
+      _fakeAdminResult;
 
   @override
   Future<SetupResult> apply(Uri base) async => _fakeApplyResult;

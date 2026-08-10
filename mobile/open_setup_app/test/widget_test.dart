@@ -12,19 +12,16 @@ class FakeOpenwrtApi implements OpenwrtApi {
   Future<DeviceInfo?> getInfo(Uri base) async => null;
 
   @override
-  Future<SetupResult> configureWifi(Uri base, WifiConfig config) async {
-    return const SetupResult(success: true, message: 'OK');
-  }
+  Future<SetupResult> configureWifi(Uri base, WifiConfig config) async =>
+      const SetupResult(success: true, message: 'OK');
 
   @override
-  Future<SetupResult> configureAdmin(Uri base, AdminConfig config) async {
-    return const SetupResult(success: true, message: 'OK');
-  }
+  Future<SetupResult> configureAdmin(Uri base, AdminConfig config) async =>
+      const SetupResult(success: true, message: 'OK');
 
   @override
-  Future<SetupResult> apply(Uri base) async {
-    return const SetupResult(success: true, message: 'OK');
-  }
+  Future<SetupResult> apply(Uri base) async =>
+      const SetupResult(success: true, message: 'OK');
 }
 
 class FakeDiscoveryServiceEmpty implements DiscoveryService {

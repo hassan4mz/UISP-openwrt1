@@ -41,9 +41,7 @@ class DeviceInfo {
   @override
   bool operator ==(Object other) {
     if (identical(this, other)) return true;
-    return other is DeviceInfo &&
-        other.mac == mac &&
-        other.url == url;
+    return other is DeviceInfo && other.mac == mac && other.url == url;
   }
 
   @override
@@ -81,7 +79,8 @@ class WifiConfig {
     };
   }
 
-  bool get isValid => ssid.isNotEmpty && password.length >= 8 && country.isNotEmpty;
+  bool get isValid =>
+      ssid.isNotEmpty && password.length >= 8 && country.isNotEmpty;
 }
 
 class AdminConfig {

@@ -1,41 +1,47 @@
 ```
-# Dependencies
-.pub-cache/
+# Flutter/Dart specific
 .dart_tool/
-build/
+.build/
+.pub/
+packages/
+*.iws
+*.iml
+*.ipr
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 
-# Environment
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
+**/logs
 
-# Editors
+# Coverage
+coverage/
+htmlcov/
+
+# IDE
 .vscode/
 .idea/
 *.swp
 *.swo
 
-# OS generated files
-.DS_Store
-Thumbs.db
+# Temp files
+*.tmp
+*.temp
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
+# Build outputs
+build/
+dist/
+target/
 
-# Distribution / packaging
-*.tar
-*.tar.*
-*.jar
-*.war
-*.zip
-*.gz
-*.rar
-*.7z
+# Dependencies
+node_modules/
+vendor/
 ```
